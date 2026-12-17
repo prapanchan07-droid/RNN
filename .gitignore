@@ -1,0 +1,18 @@
+# Environment and secrets
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+jupyter_runtime/
+.github/modernize/
+
+# Datasets
+Datasets/
+en-fr.csv
+artifacts/test_set_sample.csv
+
+# Model weights
+models/
+*.h5
+*.keras

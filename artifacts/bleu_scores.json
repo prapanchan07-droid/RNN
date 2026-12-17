@@ -1,0 +1,7 @@
+{
+    "bleu_1": 19.38,
+    "bleu_2": 9.75,
+    "bleu_3": 6.06,
+    "bleu_4": 4.15,
+    "evaluated_samples": 200
+}

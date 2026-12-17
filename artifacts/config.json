@@ -1,0 +1,9 @@
+{
+    "vocab_size_en": 13876,
+    "vocab_size_fr": 16134,
+    "max_len_en": 15,
+    "max_len_fr": 16,
+    "start_token_id": 2,
+    "end_token_id": 3,
+    "unk_token_id": 1
+}
